@@ -1,0 +1,4 @@
+motor_1|  6.1 A| normal
+motor_2|  11.9 A| overload
+motor_3|  7.6 A| normal
+motor_4|  14.9 A| overload
